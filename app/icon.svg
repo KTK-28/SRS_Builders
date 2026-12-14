@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#202523" />
+      <stop offset="100%" stop-color="#352b22" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1a8" />
+      <stop offset="50%" stop-color="#e8ae2b" />
+      <stop offset="100%" stop-color="#9e6208" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+  <rect x="2.5" y="2.5" width="59" height="59" rx="12" fill="none" stroke="url(#gold)" stroke-width="1.6" opacity="0.65" />
+  <polygon points="20,40 20,16 31,12 31,40" fill="url(#gold)" />
+  <polygon points="32,40 32,14 43,18 43,40" fill="#dfe5ec" />
+  <polyline points="12,44 22,34 32,43 42,32 52,44" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="32" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" letter-spacing="2" fill="url(#gold)">SRS</text>
+</svg>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { projects, Project } from "@/lib/site-data";
+import { projects, Project, assetUrl } from "@/lib/site-data";
 import { StatusTag } from "./status-tag";
 
 type CityKey = "All" | "Jodhpur" | "Kuchaman" | "Ajmer";
@@ -136,7 +136,7 @@ export function RajasthanMapSection() {
 
               {/* Authentic Rajasthan Districts Map (Clean, high-fidelity Mercator projection) */}
               <image
-                href="/rajasthan-districts.png"
+                href={assetUrl("/rajasthan-districts.png")}
                 x="0"
                 y="0"
                 width="790"

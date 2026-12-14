@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { assetUrl } from "@/lib/site-data";
 
 type GalleryItem = {
   src: string;
@@ -106,7 +107,7 @@ export function SaiAashiyanaGallery() {
         <div className="sa-gallery-stage">
           <div className="sa-gallery-media">
             <Image
-              src={current.src}
+              src={assetUrl(current.src)}
               alt={current.title}
               fill
               sizes="(max-width: 760px) 100vw, 1180px"
@@ -137,7 +138,7 @@ export function SaiAashiyanaGallery() {
               >
                 <span className="sa-thumb-frame">
                   <Image
-                    src={item.src}
+                    src={assetUrl(item.src)}
                     alt={item.title}
                     fill
                     sizes="180px"

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { projects } from "@/lib/site-data";
+import { projects, assetUrl } from "@/lib/site-data";
 
 function SrsVectorLogo() {
   return (
@@ -253,7 +253,7 @@ export function SiteFooter() {
       {/* Full-Width Blended Architectural Sketch Skyline */}
       <div className="srs-footer-skyline" aria-hidden="true">
         <Image
-          src="/srs-footer-skyline.png"
+          src={assetUrl("/srs-footer-skyline.png")}
           width={1024}
           height={204}
           alt=""

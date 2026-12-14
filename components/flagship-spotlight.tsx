@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { assetUrl } from "@/lib/site-data";
 import { StatusTag } from "./status-tag";
 import { JdaApprovedSeal } from "./jda-seal";
 
@@ -132,7 +133,7 @@ export function FlagshipSpotlight() {
           <div className="flagship-visual">
             <div 
               className="flagship-hero-image"
-              style={{ backgroundImage: `url(${PERSPECTIVES[activeTab].image})` }}
+              style={{ backgroundImage: `url(${assetUrl(PERSPECTIVES[activeTab].image)})` }}
             >
               {/* Perspective Selector Pills */}
               <div className="perspective-tabs" role="tablist" aria-label="Select Villa View">

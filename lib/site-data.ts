@@ -1,3 +1,10 @@
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+export function assetUrl(path: string): string {
+  if (!path || path.startsWith("http://") || path.startsWith("https://")) return path;
+  return path.startsWith("/") ? `${BASE_PATH}${path}` : `${BASE_PATH}/${path}`;
+}
+
 export type Status = "Ongoing" | "Completed";
 
 export type Project = {
@@ -39,7 +46,7 @@ export const projects: Project[] = [
     tagline: "A quieter kind of luxury.",
     description:
       "A thoughtfully planned villa community shaped around light, privacy and the warmth of a well-made home.",
-    image: "/sai-aashiyana-hero.jpg",
+    image: assetUrl("/sai-aashiyana-hero.jpg"),
   },
   {
     slug: "sai-residency",
@@ -52,7 +59,7 @@ export const projects: Project[] = [
     tagline: "Everyday living, elevated.",
     description:
       "A completed 3 BHK villa community at Dali Bai Circle, Jodhpur from the SRS portfolio.",
-    image: "/sai-residency.jpg",
+    image: assetUrl("/sai-residency.jpg"),
   },
   {
     slug: "sai-enclave",
@@ -65,7 +72,7 @@ export const projects: Project[] = [
     tagline: "Rooted in belonging.",
     description:
       "A completed 1 & 2 BHK apartment community in Nayapura Mandore, Jodhpur.",
-    image: "/sai-enclave.jpg",
+    image: assetUrl("/sai-enclave.jpg"),
   },
   {
     slug: "sai-vaishali-nagar",
@@ -78,7 +85,7 @@ export const projects: Project[] = [
     tagline: "The next chapter.",
     description:
       "An ongoing 3 BHK villa development located near Tehsil in Kuchaman.",
-    image: "/sai-vaishali-nagar.jpg",
+    image: assetUrl("/sai-vaishali-nagar.jpg"),
   },
   {
     slug: "rangoli-aashiyana",
@@ -91,7 +98,7 @@ export const projects: Project[] = [
     tagline: "Made for moments that stay.",
     description:
       "An ongoing 1, 2 & 3 BHK apartment development on Makadwali Road, Ajmer.",
-    image: "/rangoli-aashiyana.jpg",
+    image: assetUrl("/rangoli-aashiyana.jpg"),
   },
 ];
 
@@ -114,7 +121,7 @@ export const blogs: BlogPost[] = [
       "Beyond the walls of your home, community infrastructure defines day-to-day comfort. Paved driveways, underground electrical cabling, gated 24×7 security, and dedicated green pockets protect both your privacy and long-term neighborhood value.",
       "Always review RERA documentation, plot orientation, and future maintenance provisions before committing—clarity on paper ensures peace of mind for decades.",
     ],
-    image: "/sai-aashiyana-hero.jpg",
+    image: assetUrl("/sai-aashiyana-hero.jpg"),
   },
   {
     slug: "considered-villa-living-in-jodhpur",
@@ -134,7 +141,7 @@ export const blogs: BlogPost[] = [
       "On both East- and West-facing 25 × 50 villa designs at Sai Aashiyana, triple open ventilation zones—a front garden lawn, covered first-floor sit-out terrace, and rear utility OTS shaft—pull fresh air through the central dining lobby without overheating interiors.",
       "Combined with shaded elders' seating corners, jogging tracks, and lush community parks steps from your gate, everyday life slows into a calmer, more connected rhythm.",
     ],
-    image: "/sai-residency.jpg",
+    image: assetUrl("/sai-residency.jpg"),
   },
   {
     slug: "why-location-is-more-than-an-address",
@@ -154,7 +161,7 @@ export const blogs: BlogPost[] = [
       "Across Rajasthan—whether in Shikargarh, Dali Bai Circle, and Nayapura Mandore in Jodhpur, near Tehsil in Kuchaman, or on Makadwali Road in Ajmer—each SRS Build Ventures address is chosen for balanced access to urban essentials alongside peaceful internal streetscapes.",
       "Pair strong micro-location fundamentals with shared amenities like a neighborhood commercial store, community temple, and landscaped parks, and your address becomes a genuinely self-sustaining community.",
     ],
-    image: "/rangoli-aashiyana.jpg",
+    image: assetUrl("/rangoli-aashiyana.jpg"),
   },
   {
     slug: "east-vs-west-facing-vastu-planning",
@@ -174,6 +181,6 @@ export const blogs: BlogPost[] = [
       "On a West-facing plot, however, the compass flips—so our architects placed the 9'5\" × 12'0\" modular kitchen at the rear South-East corner (Agni Kon), anchored by a generous 18'0\" × 14'6\" central dining lobby with a sweeping curved staircase and walk-in dressing corridor.",
       "Both blueprints preserve the exact 3 BHK + Lounge comfort, private parking bay, landscape lawn, and breezy covered terrace—ensuring neither orientation compromises on light, Vastu harmony, or usability.",
     ],
-    image: "/sai-vaishali-nagar.jpg",
+    image: assetUrl("/sai-vaishali-nagar.jpg"),
   },
 ];

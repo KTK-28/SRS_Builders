@@ -1,5 +1,7 @@
 "use client";
 
+import { assetUrl } from "@/lib/site-data";
+
 interface AmenityItem {
   num: string;
   title: string;
@@ -121,7 +123,7 @@ export function AmenitiesMarquee({ headingsOnly = true }: { headingsOnly?: boole
             <article
               key={`${item.num}-${index}`}
               className={`marquee-card ${headingsOnly ? "headings-only" : ""}`}
-              style={{ backgroundImage: `url(${item.image})` }}
+              style={{ backgroundImage: `url(${assetUrl(item.image)})` }}
             >
               <div className="marquee-card-top">
                 <span className="marquee-num">{item.num}</span>

@@ -8,7 +8,7 @@ import { JdaApprovedSeal } from "@/components/jda-seal";
 export const metadata: Metadata = {
   title: "About Us | SRS Build Ventures LLP",
   description:
-    "Learn about SRS Build Ventures LLP, our founder Pawan, architectural philosophy, RERA-registered residential enclaves, and developments across Jodhpur, Kuchaman, and Ajmer.",
+    "Learn about SRS Build Ventures LLP, our founder Mr. Rajesh Panwar, architectural philosophy, RERA-registered residential enclaves, and developments across Jodhpur, Kuchaman, and Ajmer.",
 };
 
 const PILLARS = [
@@ -63,7 +63,7 @@ export default function AboutPage() {
       {/* Founder & Philosophy */}
       <section className="leadership">
         <div className="portrait">
-          <div className="portrait-ring">P</div>
+          <div className="portrait-ring">R</div>
         </div>
         <div>
           <p className="eyebrow">Leadership & Philosophy</p>
@@ -77,7 +77,7 @@ export default function AboutPage() {
             Makadwali Road and Nayapura Mandore—is guided by honest layouts, clear RERA compliance, and open green spaces.
           </p>
           <p>
-            <strong>Pawan</strong>
+            <strong>Mr. Rajesh Panwar</strong>
             <br />
             <span>Founder · SRS Build Ventures LLP</span>
           </p>

@@ -868,6 +868,7 @@ span.status-tag,
 
 .flagship-container {
   max-width: 1320px;
+  width: 100%;
   margin: 0 auto;
   position: relative;
   z-index: 1;
@@ -927,9 +928,15 @@ span.status-tag,
 
 .flagship-grid {
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   gap: clamp(40px, 6vw, 85px);
   align-items: center;
+}
+
+.flagship-story,
+.flagship-visual {
+  min-width: 0;
+  max-width: 100%;
 }
 
 /* Left Narrative Column */
@@ -1064,6 +1071,7 @@ span.status-tag,
 }
 
 .flagship-hero-image {
+  width: 100%;
   aspect-ratio: 1.15;
   min-height: 480px;
   border-radius: 20px;
@@ -1186,29 +1194,50 @@ span.status-tag,
 /* Responsive adjustments */
 @media (max-width: 960px) {
   .flagship-grid {
-    grid-template-columns: 1fr;
-    gap: 40px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
   }
   .flagship-hero-image {
-    min-height: 380px;
+    aspect-ratio: auto;
+    min-height: 360px;
+    width: 100%;
+  }
+  .presence-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .enquiry-modern-inner {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media (max-width: 600px) {
   .flagship-section {
-    padding: 52px 20px;
+    padding: 48px 16px;
+  }
+  .flagship-title {
+    font-size: clamp(2.15rem, 9vw, 3.2rem);
   }
   .flagship-specs-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 12px;
   }
+  .flagship-spec-card {
+    min-width: 0;
+    max-width: 100%;
+  }
   .flagship-hero-image {
-    min-height: 310px;
-    aspect-ratio: 4 / 3;
-    padding: 16px;
+    aspect-ratio: auto;
+    min-height: 320px;
+    width: 100%;
+    padding: 14px;
+  }
+  .perspective-btn {
+    padding: 6px 11px;
+    font-size: 0.7rem;
   }
   .floating-stat-badge {
     padding: 8px 12px;
+    max-width: 100%;
   }
   .flagship-image-footer {
     flex-direction: column;
@@ -1222,12 +1251,14 @@ span.status-tag,
   .flagship-topbar {
     flex-direction: column;
     align-items: flex-start;
+    margin-bottom: 28px;
   }
   .flagship-actions {
     flex-direction: column;
     align-items: stretch;
   }
   .flagship-actions .button {
+    width: 100%;
     justify-content: center;
   }
 }

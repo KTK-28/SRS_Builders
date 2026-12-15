@@ -159,7 +159,7 @@ export function HomePage() {
       {/* Leadership Section */}
       <section id="about" className="leadership">
         <div className="portrait">
-          <div className="portrait-ring">P</div>
+          <div className="portrait-ring">R</div>
         </div>
         <div>
           <SectionHead
@@ -171,7 +171,7 @@ export function HomePage() {
             families grow and a neighbourhood begins to feel like your own.
           </p>
           <p>
-            <strong>Pawan</strong>
+            <strong>Mr. Rajesh Panwar</strong>
             <br />
             <span>Founder · SRS Build Ventures</span>
           </p>
